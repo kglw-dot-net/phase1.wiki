@@ -5,9 +5,11 @@ KGLW.net will be the definitive source for King Gizzard & the Lizard Wizard setl
 # PLAN
 Our developing plan is to build the site and its community in phases.
 
-Phase One: Operating website connected to a database to track setlists, song performances, and other performance-related data. We will develop and post reviews, essays, and other content related to the band. We will not allow for users to create accounts at this point. We will secure social media accounts and begin to cultivate followers. We will investigate incorporating as an organization and becoming a 501(c)3 non-profit. 
+**Phase One**: Operating website connected to a database to track setlists, song performances, and other performance-related data. We will develop and post reviews, essays, and other content related to the band. We will not allow for users to create accounts at this point. We will secure social media accounts and begin to cultivate followers. We will investigate incorporating as an organization and becoming a 501(c)3 non-profit. 
 
-Phase Two: We will expand to allow users to create accounts for the primary purpose of tracking shows attended and posting reviews. We will file to become a non-profit organization. We will focus efforts on fundraising.
+**Phase Two**: We will expand to allow users to create accounts for the primary purpose of tracking shows attended and posting reviews. We will file to become a non-profit organization. We will focus efforts on fundraising. We will establish a Board of Directors.
+
+**Phase Three**: The organization will hire an Executive Director who will oversee site operations and be responsive to the Board of Directors. Additional positions will be created to facilitate the operation of the site and the non-profit.
 
 
 ## Decision points & Questions 
