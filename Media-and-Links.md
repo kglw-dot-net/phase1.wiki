@@ -19,9 +19,15 @@ Pennsylvania Non-Profit Corporations: https://www.dos.pa.gov/BusinessCharities/B
 
 Pennsylvania Non-Profit Forms. https://www.dos.pa.gov/BusinessCharities/Business/RegistrationForms/Pages/default.aspx _The most important here are the "Articles of Incorporation"_
 
-### Mockingbird Foundation Documents
+### Mockingbird Foundation Documents and Related
 Articles of Incorporation: https://mbird.org/wp-content/uploads/2010/08/MbirdArticles.pdf
 
 By-laws: https://mbird.org/wp-content/uploads/2019/04/ByLaws-20190408.pdf
+
+Phish.net legal: https://phish.net/page/legal
+
+Mockingbird Team: https://mbird.org/about/team/
+
+Waterwheel Foundation Associated Orgs: https://www.waterwheelfoundation.org/community/
 
 
