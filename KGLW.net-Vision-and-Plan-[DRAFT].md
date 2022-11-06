@@ -10,7 +10,7 @@ Phase One: Operating website connected to a database to track setlists, song per
 Phase Two: We will expand to allow users to create accounts for the primary purpose of tracking shows attended and posting reviews. We will file to become a non-profit organization. We will focus efforts on fundraising.
 
 
-###Decision points & Questions 
+### Decision points & Questions 
 Will we host a forum in Phase Two? 
 Will we need permission to host lyrics?
 Do we begin soliciting donations during Phase One? If so, how do we handle the income? 
