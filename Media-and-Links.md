@@ -1,1 +1,7 @@
-Collect links to media for future use here
+# Gizz-Related Websites
+
+### Guides to the albums
+https://get-into-gizz.com/index.html
+
+https://boilerrhapsody.com/thegizzverseguide/
+
