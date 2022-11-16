@@ -1,9 +1,13 @@
 # Gizz-Related Websites
 
 ## Guides to the albums
-https://get-into-gizz.com/index.html
+[Get-Into-Gizz.com](https://get-into-gizz.com/index.html)
 
-https://boilerrhapsody.com/thegizzverseguide/
+[The Gizzverse Guide by Boiler Rhapsody](https://boilerrhapsody.com/thegizzverseguide/)
+
+[Guide to Pre-Gizz Bands by reddit user NatanielC17](https://docs.google.com/file/d/1k7fPVYHXpheIW6HMdnseWMRv1SvJ4t94/edit?filetype=msword) - This was posted here: [r/kgatlw discussion](https://www.reddit.com/r/KGATLW/comments/ps27dl/king_gizzard_archive/)
+
+
 
 # Resources for site development
 
