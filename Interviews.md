@@ -9,6 +9,7 @@ May 19 - [Stu on Anthony Fantano](https://www.youtube.com/watch?v=E8MtjdwLZww)
 
 ### 2021
 Jun 21 - [3voor12 extra with Stu](https://www.youtube.com/watch?v=WKXDI_INZgs)
+
 Jan 14 - [Songwriters on Process with Stu](https://www.youtube.com/watch?v=MCpKYmrNIlg)
 
 ### 2020
@@ -35,7 +36,14 @@ May 25 - [Beat, "Interview: Psych-rock chameleons King Gizzard and the Lizard Wi
 
 May/Jun - [TapeOp, "Stu Mackenzie of King Gizzard & the Lizard Wizard: A Lot More Considered"](https://tapeop.com/interviews/149/stu-mackenzie-king-gizzard-amp-lizard-wizard/) Geoff Stanfield with Stu
 
+Apr 28 - [The Guardian, "‘Our synapses connected!’: King Gizzard and the Lizard Wizard evolve again"](https://www.theguardian.com/music/2022/apr/28/our-synapses-connected-king-gizzard-and-the-lizard-wizard-evolve-again)
+
 Apr 25 - [SPIN, "King Gizzard And The Lizard Wizard Keep Getting Bigger, And They’re As Surprised As Anyone"](https://www.spin.com/2022/04/king-gizzard-and-the-lizard-wizard-stu-mckenzie-interview/)Jonathan Cohen with Stu
 
 ### 2021
 Dec 23 - [SPIN, "Exit Interview: King Gizzard & The Lizard Wizard On Butterfly 3000, ‘Jammy’ New Music"](https://www.spin.com/2021/12/king-gizzard-and-the-lizard-wizard-interview-2021/)Ryan Reed with Stu
+
+Feb 18 - [Loud and Quiet, "Reactivating the soul: the first interview with King Gizzard about new album LW"](https://www.loudandquiet.com/interview/reactivating-the-soul-the-first-interview-with-king-gizzard-about-new-album-lw/) Luke Cartledge
+
+### 2019
+Aug 7 - [Beat, "King Gizzard & The Lizard Wizard are a genre-defying behemoth"](https://beat.com.au/king-gizzard-the-lizard-wizard-are-a-genre-defying-behemoth/)
