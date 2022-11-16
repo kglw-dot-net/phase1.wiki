@@ -27,7 +27,15 @@ No Date - [Griffin Brown, School Project Interview with Stu with solo acoustic V
 ## Print Interviews
 
 ### 2022
-Apr 25 - [SPIN, Jonathan Cohen with Stu](https://www.spin.com/2022/04/king-gizzard-and-the-lizard-wizard-stu-mckenzie-interview/)
+Oct 26 - [NME, "King Gizzard And The Lizard Wizard: 'If something is shit and no one likes it, you just put out another one the next month.'"](https://www.nme.com/big-reads/king-gizzard-and-the-lizard-wizard-cover-interview-2022-changes-3335897)Josh Martin. full band quotes
+
+Jun 13 - [Exberliner, "King Gizzard & The Lizard Wizard: 'We're a fucking weird band', with Joey](https://beat.com.au/interview-psych-rock-chameleons-king-gizzard-and-the-lizard-wizard-on-what-makes-them-unique/), Damien Cummings
+
+May 25 - [Beat, "Interview: Psych-rock chameleons King Gizzard and the Lizard Wizard on what makes them unique"](https://beat.com.au/interview-psych-rock-chameleons-king-gizzard-and-the-lizard-wizard-on-what-makes-them-unique/) Sidonie Bird de la Coeur
+
+May/Jun - [TapeOp, "Stu Mackenzie of King Gizzard & the Lizard Wizard: A Lot More Considered"](https://tapeop.com/interviews/149/stu-mackenzie-king-gizzard-amp-lizard-wizard/) Geoff Stanfield with Stu
+
+Apr 25 - [SPIN, "King Gizzard And The Lizard Wizard Keep Getting Bigger, And They’re As Surprised As Anyone"](https://www.spin.com/2022/04/king-gizzard-and-the-lizard-wizard-stu-mckenzie-interview/)Jonathan Cohen with Stu
 
 ### 2021
-Dec 23 - [SPIN, Ryan Reed with Stu](https://www.spin.com/2021/12/king-gizzard-and-the-lizard-wizard-interview-2021/)
+Dec 23 - [SPIN, "Exit Interview: King Gizzard & The Lizard Wizard On Butterfly 3000, ‘Jammy’ New Music"](https://www.spin.com/2021/12/king-gizzard-and-the-lizard-wizard-interview-2021/)Ryan Reed with Stu
