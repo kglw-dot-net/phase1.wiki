@@ -1,5 +1,13 @@
 # Gizz-Related Websites
 
+## merch
+
+https://www.redbubble.com/people/bmangoz/shop?ref=account-nav-dropdown
+
+## media
+
+https://www.instagram.com/p/Ck4ShbRp_oE/
+
 ## Guides to the albums
 [Get-Into-Gizz.com](https://get-into-gizz.com/index.html)
 
