@@ -28,7 +28,7 @@ Articles of Incorporation: https://mbird.org/wp-content/uploads/2010/08/MbirdArt
 
 By-laws: https://mbird.org/wp-content/uploads/2019/04/ByLaws-20190408.pdf
 
-Phish.net legal: https://phish.net/page/legal
+[Phish.net legal](https://phish.net/page/legal) We should write a version of the last paragraph for our purposes.
 
 Mockingbird Team: https://mbird.org/about/team/
 
