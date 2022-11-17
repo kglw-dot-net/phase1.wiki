@@ -34,4 +34,7 @@ Mockingbird Team: https://mbird.org/about/team/
 
 Waterwheel Foundation Associated Orgs: https://www.waterwheelfoundation.org/community/
 
+### Gizzard-Related Charity
+[Gizzfamily Instagram](https://www.instagram.com/gizzfamily/?igshid=YmMyMTA2M2Y%3D) Gizz Merch with proceeds going to charity
+
 
