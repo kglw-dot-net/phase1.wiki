@@ -3,11 +3,13 @@
 ## Video Interviews
 
 ### 2022
+
 Oct 26 - [ABC News Australia](https://www.youtube.com/watch?v=0arTQa4IJoU)
 
 May 19 - [Stu on Anthony Fantano](https://www.youtube.com/watch?v=E8MtjdwLZww)
 
 ### 2021
+
 Jun 21 - [3voor12 extra with Stu](https://www.youtube.com/watch?v=WKXDI_INZgs)
 
 Jan 14 - [Songwriters on Process with Stu](https://www.youtube.com/watch?v=MCpKYmrNIlg)
@@ -15,12 +17,17 @@ Jan 14 - [Songwriters on Process with Stu](https://www.youtube.com/watch?v=MCpKY
 ### 2020
 
 ### 2018
+
+Nov 30 - [Double J Take 5 Radio Show](https://www.abc.net.au/radio/programs/take-5/king-gizzard-and-the-lizard-wizard-take-5/10572370)
+
 Jun 10 - [Nardwuar vs. King Gizzard & The Lizard Wizard](https://www.youtube.com/watch?v=ENCswmcSALI)
 
 ### 2016
+
 Jun 17 - [Live in Limbo with Stu](https://www.youtube.com/watch?v=8hW_OeSrLQA)
 
 ### 2014
+
 Apr 23 - [The AU Review with Cavs, Joey, and Lucas](https://www.youtube.com/watch?v=MCpKYmrNIlg)
 
 No Date - [Griffin Brown, School Project Interview with Stu with solo acoustic Vegemite](https://www.youtube.com/watch?v=PuL45bLHEWI)
@@ -28,6 +35,9 @@ No Date - [Griffin Brown, School Project Interview with Stu with solo acoustic V
 ## Print Interviews
 
 ### 2022
+
+Nov 17 - [Straight.com Ambrose on divide between Murlocs and King Gizz](https://www.straight.com/music/murlocs-bring-it-back-down-to-earth), [additional questions cut from article](https://www.reddit.com/r/KGATLW/comments/yxtsso/i_interviewed_amby_heres_the_story/)
+
 Oct 26 - [NME, "King Gizzard And The Lizard Wizard: 'If something is shit and no one likes it, you just put out another one the next month.'"](https://www.nme.com/big-reads/king-gizzard-and-the-lizard-wizard-cover-interview-2022-changes-3335897)Josh Martin. full band quotes
 
 Jun 13 - [Exberliner, "King Gizzard & The Lizard Wizard: 'We're a fucking weird band', with Joey](https://beat.com.au/interview-psych-rock-chameleons-king-gizzard-and-the-lizard-wizard-on-what-makes-them-unique/), Damien Cummings
@@ -41,9 +51,17 @@ Apr 28 - [The Guardian, "‘Our synapses connected!’: King Gizzard and the Liz
 Apr 25 - [SPIN, "King Gizzard And The Lizard Wizard Keep Getting Bigger, And They’re As Surprised As Anyone"](https://www.spin.com/2022/04/king-gizzard-and-the-lizard-wizard-stu-mckenzie-interview/)Jonathan Cohen with Stu
 
 ### 2021
+
 Dec 23 - [SPIN, "Exit Interview: King Gizzard & The Lizard Wizard On Butterfly 3000, ‘Jammy’ New Music"](https://www.spin.com/2021/12/king-gizzard-and-the-lizard-wizard-interview-2021/)Ryan Reed with Stu
 
 Feb 18 - [Loud and Quiet, "Reactivating the soul: the first interview with King Gizzard about new album LW"](https://www.loudandquiet.com/interview/reactivating-the-soul-the-first-interview-with-king-gizzard-about-new-album-lw/) Luke Cartledge
 
 ### 2019
+
 Aug 7 - [Beat, "King Gizzard & The Lizard Wizard are a genre-defying behemoth"](https://beat.com.au/king-gizzard-the-lizard-wizard-are-a-genre-defying-behemoth/)
+
+##2017
+
+Dec 6 - [Consequence](https://consequence.net/2017/12/band-of-the-year-king-gizzard-and-the-lizard-wizard-cant-stop-wont-stop-and-dont-need-to-stop/)
+
+Apr 12 - [Observer](https://observer.com/2017/04/king-gizzard-and-the-lizard-wizard-interview/)
