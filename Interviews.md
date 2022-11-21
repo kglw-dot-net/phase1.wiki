@@ -1,6 +1,6 @@
 # List of King Gizzard interviews and links
 
-## Video Interviews
+## Recorded Interviews
 
 ### 2022
 
@@ -25,6 +25,8 @@ Jun 10 - [Nardwuar vs. King Gizzard & The Lizard Wizard](https://www.youtube.com
 ## 2017
 
 Aug 15 - [Amoeba Whats In My Bag? Series](https://www.youtube.com/watch?v=e8oexqhDaEo)
+
+Feb - [On-air Triple J Interview (page/recording lost)](https://www.abc.net.au/triplej/musicnews/s4613979.htm) [alternate link to article that quotes interview](https://musicfeeds.com.au/news/king-gizzard-confirm-existence-parallel-gizzverse/)
 
 ### 2016
 
@@ -67,5 +69,7 @@ Aug 7 - [Beat, "King Gizzard & The Lizard Wizard are a genre-defying behemoth"](
 ##2017
 
 Dec 6 - [Consequence](https://consequence.net/2017/12/band-of-the-year-king-gizzard-and-the-lizard-wizard-cant-stop-wont-stop-and-dont-need-to-stop/)
+
+Jul 17 - [Relix feature/pre-show questions](https://relix.com/articles/detail/journey_to_the_center_of_the_gizzverse_with_king_gizzard_and_the_lizard_wizard/)
 
 Apr 12 - [Observer](https://observer.com/2017/04/king-gizzard-and-the-lizard-wizard-interview/)
