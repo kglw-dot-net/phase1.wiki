@@ -16,6 +16,8 @@ Jan 14 - [Songwriters on Process with Stu](https://www.youtube.com/watch?v=MCpKY
 
 ### 2020
 
+Dec 16 - [FaceCulture King Gizzard & The Lizard Wizard interview - Ambrose Kenny-Smith](https://www.youtube.com/watch?v=hGZ55hxXpMM)
+
 ### 2018
 
 Nov 30 - [Double J Take 5 Radio Show](https://www.abc.net.au/radio/programs/take-5/king-gizzard-and-the-lizard-wizard-take-5/10572370)
@@ -37,6 +39,10 @@ Jun 17 - [Live in Limbo with Stu](https://www.youtube.com/watch?v=8hW_OeSrLQA)
 Apr 23 - [The AU Review with Cavs, Joey, and Lucas](https://www.youtube.com/watch?v=MCpKYmrNIlg)
 
 No Date - [Griffin Brown, School Project Interview with Stu with solo acoustic Vegemite](https://www.youtube.com/watch?v=PuL45bLHEWI)
+
+### 2012 
+
+Dec - [Stu & Eric Interview on Speaker TV](https://www.youtube.com/watch?v=QIJgqO6MKO4)
 
 ## Print Interviews
 
