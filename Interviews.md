@@ -75,10 +75,14 @@ Aug 06 - [Stu Mackenzie: "King Gizzard was made to be loose... we didn't have a 
 
 Aug 7 - [Beat, "King Gizzard & The Lizard Wizard are a genre-defying behemoth"](https://beat.com.au/king-gizzard-the-lizard-wizard-are-a-genre-defying-behemoth/)
 
-###2017
+### 2017
 
 Dec 6 - [Consequence](https://consequence.net/2017/12/band-of-the-year-king-gizzard-and-the-lizard-wizard-cant-stop-wont-stop-and-dont-need-to-stop/)
 
 Jul 17 - [Relix 'Journey to the Center of the Gizzverse with King Gizzard and the Lizard Wizard'](https://relix.com/articles/detail/journey_to_the_center_of_the_gizzverse_with_king_gizzard_and_the_lizard_wizard/)
 
 Apr 12 - [Observer](https://observer.com/2017/04/king-gizzard-and-the-lizard-wizard-interview/)
+
+### 2016
+
+Nov 22 - [Audio technology King Gizzard’s Lo-Fi Gut Feeling](https://www.audiotechnology.com/features/king-gizzards-lo-fi-gut-feeling)
