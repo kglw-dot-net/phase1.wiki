@@ -72,7 +72,7 @@ Feb 18 - [Loud and Quiet, "Reactivating the soul: the first interview with King 
 
 Aug 7 - [Beat, "King Gizzard & The Lizard Wizard are a genre-defying behemoth"](https://beat.com.au/king-gizzard-the-lizard-wizard-are-a-genre-defying-behemoth/)
 
-##2017
+###2017
 
 Dec 6 - [Consequence](https://consequence.net/2017/12/band-of-the-year-king-gizzard-and-the-lizard-wizard-cant-stop-wont-stop-and-dont-need-to-stop/)
 
