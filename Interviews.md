@@ -67,6 +67,9 @@ Apr 25 - [SPIN, "King Gizzard And The Lizard Wizard Keep Getting Bigger, And The
 Dec 23 - [SPIN, "Exit Interview: King Gizzard & The Lizard Wizard On Butterfly 3000, ‘Jammy’ New Music"](https://www.spin.com/2021/12/king-gizzard-and-the-lizard-wizard-interview-2021/)Ryan Reed with Stu
 
 Feb 18 - [Loud and Quiet, "Reactivating the soul: the first interview with King Gizzard about new album LW"](https://www.loudandquiet.com/interview/reactivating-the-soul-the-first-interview-with-king-gizzard-about-new-album-lw/) Luke Cartledge
+### 2020
+
+Aug 06 - [Stu Mackenzie: "King Gizzard was made to be loose... we didn't have a rehearsal for years!"](https://www.guitarworld.com/features/stu-mackenzie-king-gizzard-was-made-to-be-loose-we-didnt-have-a-rehearsal-for-years)
 
 ### 2019
 
