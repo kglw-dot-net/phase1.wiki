@@ -4,6 +4,8 @@
 
 ### 2022
 
+Dec 16 - [Exit Interview: King Gizzard And The Lizard Wizard’s Lucas Harwood On Prolific 2022, Bed Bugs, And Basslines](https://www.spin.com/2022/12/king-gizzard-lucas-harwood-exit-interview/)
+
 Oct 26 - [ABC News Australia](https://www.youtube.com/watch?v=0arTQa4IJoU)
 
 May 19 - [Stu on Anthony Fantano](https://www.youtube.com/watch?v=E8MtjdwLZww)
