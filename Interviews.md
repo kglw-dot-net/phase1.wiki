@@ -4,8 +4,6 @@
 
 ### 2022
 
-Dec 16 - [Exit Interview: King Gizzard And The Lizard Wizard’s Lucas Harwood On Prolific 2022, Bed Bugs, And Basslines](https://www.spin.com/2022/12/king-gizzard-lucas-harwood-exit-interview/)
-
 Oct 26 - [ABC News Australia](https://www.youtube.com/watch?v=0arTQa4IJoU)
 
 May 19 - [Stu on Anthony Fantano](https://www.youtube.com/watch?v=E8MtjdwLZww)
@@ -13,6 +11,8 @@ May 19 - [Stu on Anthony Fantano](https://www.youtube.com/watch?v=E8MtjdwLZww)
 ### 2021
 
 Jun 21 - [3voor12 extra with Stu](https://www.youtube.com/watch?v=WKXDI_INZgs)
+
+May 01 - [Tape Notes Podcast Ep. 64: King Gizzard & the Lizard Wizard](https://www.youtube.com/watch?v=ODI0x2unT2Q)
 
 Jan 14 - [Songwriters on Process with Stu](https://www.youtube.com/watch?v=MCpKYmrNIlg)
 
@@ -49,6 +49,8 @@ Dec - [Stu & Eric Interview on Speaker TV](https://www.youtube.com/watch?v=QIJgq
 ## Print Interviews
 
 ### 2022
+
+Dec 16 - [Exit Interview: King Gizzard And The Lizard Wizard’s Lucas Harwood On Prolific 2022, Bed Bugs, And Basslines](https://www.spin.com/2022/12/king-gizzard-lucas-harwood-exit-interview/)
 
 Nov 17 - [Straight.com Ambrose on divide between Murlocs and King Gizz](https://www.straight.com/music/murlocs-bring-it-back-down-to-earth), [additional questions cut from article](https://www.reddit.com/r/KGATLW/comments/yxtsso/i_interviewed_amby_heres_the_story/)
 
