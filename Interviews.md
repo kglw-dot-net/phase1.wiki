@@ -50,6 +50,8 @@ Dec - [Stu & Eric Interview on Speaker TV](https://www.youtube.com/watch?v=QIJgq
 
 ### 2022
 
+Dec 20 - [Inside the strange world of King Gizzard & the Lizard Wizard, the most eclectic and prolific guitar band on Earth](https://www.guitarworld.com/features/king-gizzard-and-the-lizard-wizard-stu-mackenzie-omnium-gatherum)
+
 Dec 16 - [Exit Interview: King Gizzard And The Lizard Wizard’s Lucas Harwood On Prolific 2022, Bed Bugs, And Basslines](https://www.spin.com/2022/12/king-gizzard-lucas-harwood-exit-interview/)
 
 Nov 17 - [Straight.com Ambrose on divide between Murlocs and King Gizz](https://www.straight.com/music/murlocs-bring-it-back-down-to-earth), [additional questions cut from article](https://www.reddit.com/r/KGATLW/comments/yxtsso/i_interviewed_amby_heres_the_story/)
