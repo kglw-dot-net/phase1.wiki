@@ -9,3 +9,7 @@ Float Along - Fill Your Lungs is one of the classic King Gizz closers. The regul
 ##Work This Time - 6 Jan 2023 at TSB Stadium, New Plymouth, Aotearoa (New Zealand)  
 
 best Joey solo so far?
+
+##The River - 26 Oct 2022 at The Eastern, Atlanta, GA, USA
+
+Forever a King Gizz live highlight, in one sense if every version is notable then none are; but The River ebbs and flows. Usually an opportunity to float along and relax, Atlanta were instead treated to the raging whitewash.
