@@ -21,6 +21,6 @@ The organization will hire an Executive Director who will oversee site operation
 ## Decision points & Questions 
 Will we host a discussion forum in Phase Two?
  
-Will we need band permission to host lyrics?
+Will we need band permission to host lyrics?  (PERMISSION GRANTED!)
 
 Do we begin soliciting donations during Phase One? If so, how do we handle the income? 
