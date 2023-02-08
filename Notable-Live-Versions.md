@@ -13,3 +13,6 @@ Forever a King Gizz live highlight, in one sense if every version is notable the
 
 ## Ice V - 04 Oct 2022 at Roseland Theater, Portland, OR, USA
 Joey introduces this song as per usual: 'white-boy funk'. But the thing that sets this rendition apart is how the band lose their cool and go extra hard with the jam.
+
+## Presumptuous - 2 Oct 2022 at Greek Theatre, Berkeley, CA
+A standout show in general, their first marathon in the US, and the establishment of Fall 2022 as the 'white-boy funk' tour. Presumptuous is the best example. Joey usually saves a big guitar solo for Work This Time, or another old song, but not this time.
