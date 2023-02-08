@@ -1,4 +1,4 @@
-##Let Me Mend The Past - 18 Oct 2019 at La Riviera, Madrid, Spain
+## Let Me Mend The Past - 18 Oct 2019 at La Riviera, Madrid, Spain
 
 Ambrose doesn't often get his moment to sing lead vocals live, so when he does you hope he'll put as much of himself behind it as here in Spain. This particular recording was chosen for the Chunky Shrapnel live album, and with a whole tour to select from, it was clearly for a good reason. This is surely one of the most hokey King Gizzard songs, a deep cut from Oddments that rarely gets the live treatment; but six years later, far from home, Ambrose found the perfect opportunity to let his passion tear through the Bubblegum Pop. Often the 'class clown' with the distinct wail, his performance here is astonishingly earnest — doubly so when you realise he was casually sailing atop the wild crowd through most of it.
 
