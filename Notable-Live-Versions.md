@@ -4,7 +4,7 @@
 Forever a King Gizzard live staple, in one sense if every version is notable then none are; but The River still ebbs and flows.
 
 ## [10 Oct 2022 at Red Rocks Amphitheatre, Morrison, CO, USA](https://kglw.net/setlists/2022/10/10/red-rocks-amphitheatre-morrison-co.html)
-How could they have not played The River first night at Red Rocks? Situated right at the end of the set before a new song to finish, it was guaranteed to be a standout performance for a set of career defining shows. Determined to not play it safe, the bends of this River take a surprisingly dark turn.
+How could they have not played The River first night at Red Rocks? Situated right at the end of the set before a new song to finish, it was guaranteed to be a standout performance for a set of career defining shows. Determined to not play it safe, the bends of this River take a surprisingly dark turn. The song is a natural pair with _Wah Wah_, elements are easily mixed between the two given they each have time signatures with odd numbers of beats (5/4 and 7/4) — so it is the unusual use of _Crumbling Castle_ teases (1:30-1:40, and middle section) in this version that just push the tone along with ominous tinges.
 
 ## [26 Oct 2022 at The Eastern, Atlanta, GA, USA](https://kglw.net/setlists/2022/10/26/the-eastern-atlanta-ga.html)
 Usually an opportunity to float and relax, Atlanta were instead treated to the raging whitewash.
