@@ -19,7 +19,7 @@ Ambrose doesn't always get his moment to sing lead vocals live, so when he does 
 Float Along - Fill Your Lungs is one of the classic King Gizz closers. The regular version is a very lush, calming song, so what makes this version stand out is the heavy, droning jam right in the middle...
 
 ### Work This Time - [6 Jan 2023 at TSB Stadium, New Plymouth, Aotearoa (New Zealand)](https://kglw.net/setlists/2023/01/06/tsb-stadium-new-plymouth.html)  
-best Joey solo so far?
+best Joey solo so far? Or Paris, France March 2 2023
 
 ### Ice V - [4 Oct 2022 at Roseland Theater, Portland, OR, USA](https://kglw.net/setlists/2022/10/04/roseland-theater-portland-or.html)
 Ice V typically takes after its name, delivering their coolest Funk, so what sets this rendition apart is when the band lose their chill to make way for a searing jam.
