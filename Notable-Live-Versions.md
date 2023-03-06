@@ -26,3 +26,6 @@ Ice V typically takes after its name, delivering their coolest Funk, so what set
 
 ### Presumptuous - [2 Oct 2022 at William Randolph Hearst Greek Theatre, Berkeley, CA, USA](https://kglw.net/setlists/2022/10/02/william-randolph-hearst-greek-theatre-berkeley-ca.html)
 A standout show in general, their first marathon in the US, and the establishment of Fall 2022 as the 'white-boy funk' tour. Presumptuous is the best example. Joey usually saves a big guitar solo for Work This Time, or another old song, but not this time.
+
+### Hot Water - [6 Mar 2023 at Plan B, Malmö, Sweden](https://kglw.net/setlists/2023/03/06/plan-b-malmo.html)
+Eerie
